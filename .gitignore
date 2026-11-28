@@ -1,0 +1,9 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform/build/
+.terraform.lock.hcl
+__pycache__/
+.pytest_cache/
+.venv/
+*.tfvars
